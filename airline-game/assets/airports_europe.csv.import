@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bhig1jv6dtpu8"
+
+[deps]
+
+files=["res://assets/airports_europe.Airport Code (IATA).translation", "res://assets/airports_europe.Flughafenname.translation", "res://assets/airports_europe.Latitude.translation", "res://assets/airports_europe.Longitude.translation", "res://assets/airports_europe.Passagiere.translation", "res://assets/airports_europe.Land.translation"]
+
+source_file="res://assets/airports_europe.csv"
+dest_files=["res://assets/airports_europe.Airport Code (IATA).translation", "res://assets/airports_europe.Flughafenname.translation", "res://assets/airports_europe.Latitude.translation", "res://assets/airports_europe.Longitude.translation", "res://assets/airports_europe.Passagiere.translation", "res://assets/airports_europe.Land.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

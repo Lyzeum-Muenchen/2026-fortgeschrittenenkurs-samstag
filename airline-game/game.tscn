@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cyw0fklu68mjj"]
+
+[ext_resource type="PackedScene" uid="uid://cimuj56hpqnn6" path="res://scenes/europe_map.tscn" id="1_80nbo"]
+
+[node name="Game" type="Node2D" unique_id=2134334540]
+
+[node name="EuropeMap" parent="." unique_id=2044096200 instance=ExtResource("1_80nbo")]

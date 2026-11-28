@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bs0dluojy3wkc"]
+
+[ext_resource type="Script" uid="uid://cf7pe2p8giklb" path="res://scenes/airport_dot.gd" id="1_y4e7l"]
+
+[node name="AirportDot" type="Node2D" unique_id=1482495132]
+script = ExtResource("1_y4e7l")

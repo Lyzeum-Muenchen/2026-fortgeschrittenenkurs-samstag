@@ -1,0 +1,101 @@
+Rang,Airport Code (IATA),Flughafenname,Latitude,Longitude,Passagiere_pro_Jahr,Land
+1,LHR,London Heathrow Airport,51.4700,-0.4543,85,Vereinigtes Königreich
+2,IST,Istanbul Airport,41.2753,28.7519,85,Türkei
+3,CDG,Aéroport Paris-Charles-de-Gaulle,49.0097,2.5479,73,Frankreich
+4,AMS,Amsterdam Airport Schiphol,52.3105,4.7683,69,Niederlande
+5,MAD,Aeropuerto Adolfo Suárez Madrid-Barajas,40.4983,-3.5676,69,Spanien
+6,FRA,Flughafen Frankfurt Main,50.0379,8.5622,64,Deutschland
+7,BCN,Aeropuerto Josep Tarradellas Barcelona-El Prat,41.2974,2.0833,58,Spanien
+8,FCO,"Aeroporto di Roma-Fiumicino ""Leonardo da Vinci""",41.8003,12.2389,52,Italien
+9,MUC,Flughafen München „Franz Josef Strauß“,48.3537,11.7750,44,Deutschland
+10,LGW,London Gatwick Airport,51.1537,-0.1821,43,Vereinigtes Königreich
+11,DUB,Dublin Airport,53.4264,-6.2499,37,Irland
+12,LIS,Aeroporto Humberto Delgado Lissabon,38.7756,-9.1354,37,Portugal
+13,ORY,Aéroport Paris-Orly,48.7262,2.3652,35,Frankreich
+14,ATH,"Athens International Airport ""Eleftherios Venizelos""",37.9364,23.9445,34,Griechenland
+15,PMI,Aeropuerto de Palma de Mallorca,39.5517,2.7388,34,Spanien
+16,ZRH,Flughafen Zürich,47.4582,8.5555,33,Schweiz
+17,VIE,Flughafen Wien-Schwechat,48.1103,16.5697,33,Österreich
+18,CPH,"Københavns Lufthavn, Kastrup",55.6180,12.6508,33,Dänemark
+19,MAN,Manchester Airport,53.3588,-2.2727,33,Vereinigtes Königreich
+20,MXP,Aeroporto di Milano-Malpensa,45.6301,8.7255,32,Italien
+21,STN,London Stansted Airport,51.8860,0.2389,30,Vereinigtes Königreich
+22,OSL,"Oslo Lufthavn, Gardermoen",60.1976,11.1004,28,Norwegen
+23,AGP,Aeropuerto de Málaga-Costa del Sol,36.6749,-4.4991,27,Spanien
+24,BER,Flughafen Berlin Brandenburg „Willy Brandt“,52.3667,13.5033,27,Deutschland
+25,BRU,Brussels Airport (Brüssel-Zaventem),50.9010,4.4856,25,Belgien
+26,ARN,Stockholm Arlanda Airport,59.6498,17.9238,25,Schweden
+27,WAW,Lotnisko Chopina w Warszawie (Warschau),52.1672,20.9679,25,Polen
+28,DUS,Flughafen Düsseldorf,51.2895,6.7668,21,Deutschland
+29,ALC,Aeropuerto de Alicante-Elche Miguel Hernández,38.2822,-0.5582,20,Spanien
+30,BUD,Budapest Liszt Ferenc Nemzetközi Repülőtér,47.4385,19.2523,20,Ungarn
+31,GVA,Genève Aéroport (Genf),46.2370,6.1092,18,Schweiz
+32,LTN,London Luton Airport,51.8747,-0.3683,18,Vereinigtes Königreich
+33,PRG,Letiště Václava Havla Praha (Prag),50.1008,14.2600,18,Tschechien
+34,OTP,Aeroportul Internațional Henri Coandă București,44.5711,26.0850,18,Rumänien
+35,HEL,Helsinki-Vantaan lentoasema,60.3172,24.9633,17,Finnland
+36,EDI,Edinburgh Airport,55.9508,-3.3615,17,Vereinigtes Königreich
+37,OPO,Aeroporto Francisco Sá Carneiro (Porto),41.2481,-8.6814,17,Portugal
+38,BGY,Aeroporto di Bergamo-Orio al Serio,45.6739,9.7042,17,Italien
+39,NCE,Aéroport Nice Côte d'Azur,43.6584,7.2159,16,Frankreich
+40,HAM,Flughafen Hamburg,53.6304,9.9882,15,Deutschland
+41,BHX,Birmingham Airport,52.4539,-1.7480,14,Vereinigtes Königreich
+42,NAP,Aeroporto di Napoli-Capodichino,40.8860,14.2908,14,Italien
+43,KRK,Kraków Airport im. Jana Pawła II,50.0777,19.7848,14,Polen
+44,CTA,Aeroporto di Catania-Fontanarossa,37.4668,15.0664,13,Italien
+45,VCE,"Aeroporto di Venezia-Tessera ""Marco Polo""",45.5053,12.3519,12,Italien
+46,LYS,Aéroport Lyon-Saint Exupéry,45.7256,5.0811,12,Frankreich
+47,VLC,Aeropuerto de Valencia,39.4893,-0.4816,12,Spanien
+48,TIA,Aeroporti Ndërkombëtar i Tiranës Nënë Tereza,41.4147,19.7206,12,Albanien
+49,FAO,Aeroporto Internacional de Faro,37.0144,-7.9659,11,Portugal
+50,MRS,Aéroport Marseille Provence,43.4393,5.2214,11,Frankreich
+51,BLQ,Aeroporto di Bologna-Guglielmo Marconi,44.5354,11.2887,11,Italien
+52,LIN,Aeroporto di Milano-Linate,45.4451,9.2767,11,Italien
+53,CRL,Brussels South Charleroi Airport,50.4592,4.4538,11,Belgien
+54,CGN,Flughafen Köln/Bonn „Konrad Adenauer“,50.8659,7.1427,10,Deutschland
+55,BRS,Bristol Airport,51.3827,-2.7191,10,Vereinigtes Königreich
+56,PMO,Aeroporto di Palermo-Punta Raisi,38.1760,13.0910,10,Italien
+57,SVQ,Aeropuerto de Sevilla,37.4180,-5.8931,10,Spanien
+58,BSL,EuroAirport Basel Mulhouse Freiburg,47.5900,7.5292,10,Frankreich / Schweiz
+59,HER,Heraklion International Airport Nikos Kazantzakis,35.3397,25.1803,10,Griechenland
+60,STR,Flughafen Stuttgart,48.6899,9.2220,10,Deutschland
+61,GLA,Glasgow Airport,55.8719,-4.4331,9,Vereinigtes Königreich
+62,MLA,Malta International Airport,35.8575,14.4775,9,Malta
+63,BEG,Aerodrom Nikola Tesla Beograd,44.8184,20.3091,9,Serbien
+64,TLS,Aéroport Toulouse-Blagnac,43.6291,1.3638,9,Frankreich
+65,SKG,Thessaloniki Airport Makedonia,40.5197,22.9709,8,Griechenland
+66,SOF,Letishte Vasil Levski Sofia,42.6967,23.4114,8,Bulgarien
+67,KEF,Keflavíkurflugvöllur,63.9850,-22.6056,8,Island
+68,RIX,Starptautiskā lidosta Rīga,56.9236,23.9711,8,Lettland
+69,GDN,Port Lotniczy Gdańsk im. Lecha Wałęsy,54.3776,18.4662,7,Polen
+70,RHO,Rhodes International Airport Diagoras,36.4054,28.0862,7,Griechenland
+71,BIO,Aeropuerto de Bilbao,43.3011,-2.9106,7,Spanien
+72,NTE,Aéroport Nantes Atlantique,47.1532,-1.6107,7,Frankreich
+73,BGO,Bergen lufthavn Flesland,60.2934,5.2181,7,Norwegen
+74,EIN,Eindhoven Airport,51.4501,5.3745,7,Niederlande
+75,BFS,Belfast International Airport,54.6575,-6.2158,7,Vereinigtes Königreich
+76,BVA,Aéroport de Paris-Beauvais,49.4544,2.1128,7,Frankreich
+77,IBZ,Aeropuerto de Ibiza,38.8729,1.3731,7,Spanien
+78,KTW,Międzynarodowy Port Lotniczy Katowice,50.4743,19.0800,7,Polen
+79,BRI,Aeroporto di Bari-Karol Wojtyła,41.1389,16.7606,7,Italien
+80,CAG,Aeroporto di Cagliari-Elmas,39.2515,9.0543,6,Italien
+81,LBA,Leeds Bradford Airport,53.8659,-1.6606,6,Vereinigtes Königreich
+82,GOT,Göteborg Landvetter Airport,57.6628,12.2798,6,Schweden
+83,LUX,Aéroport de Luxembourg-Findel,49.6266,6.2115,6,Luxemburg
+84,PSA,Aeroporto di Pisa-San Giusto,43.6839,10.3927,6,Italien
+85,NCL,Newcastle International Airport,55.0375,-1.6917,6,Vereinigtes Königreich
+86,LPL,Liverpool John Lennon Airport,53.3336,-2.8497,6,Vereinigtes Königreich
+87,TRN,Aeroporto di Torino-Caselle,45.2008,7.6496,6,Italien
+88,CFU,Corfu International Airport Ioannis Kapodistrias,39.6019,19.9117,5,Griechenland
+89,VRN,Aeroporto di Verona-Villafranca,45.3957,10.8885,5,Italien
+90,ZAG,Međunarodna zračna luka Franjo Tuđman Zagreb,45.7429,16.0688,5,Kroatien
+91,EMA,East Midlands Airport,52.8311,-1.3281,5,Vereinigtes Königreich
+92,WMI,Port Lotniczy Warszawa-Modlin,52.4511,20.6518,5,Polen
+93,BDS,Aeroporto di Brindisi-Casale,40.6576,17.9470,5,Italien
+94,TIA,Chișinău International Airport,46.9277,28.9313,5,Moldau
+95,TRD,Trondheim lufthavn Værnes,63.4578,10.9240,5,Norwegen
+96,VNO,Vilniaus oro uostas,54.6341,25.2858,5,Litauen
+97,BOD,Aéroport de Bordeaux-Mérignac,44.8283,-0.7156,5,Frankreich
+98,HAJ,Flughafen Hannover-Langenhagen,52.4611,9.6850,5,Deutschland
+99,SPC,Aeropuerto de Menorca,39.8626,4.2186,5,Spanien
+100,SPU,Zračna luka Split,43.5389,16.2980,5,Kroatien

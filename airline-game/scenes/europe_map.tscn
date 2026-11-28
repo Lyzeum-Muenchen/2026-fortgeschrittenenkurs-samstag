@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cimuj56hpqnn6"]
+
+[ext_resource type="Script" uid="uid://b0niyeo535s6a" path="res://scenes/europe_map.gd" id="1_15su3"]
+[ext_resource type="Texture2D" uid="uid://c02xmwo5kq3bo" path="res://assets/Europe_location_map.png" id="1_g14ix"]
+[ext_resource type="Script" uid="uid://b1darwjn0yx2c" path="res://scenes/map_camera.gd" id="2_hml6h"]
+
+[node name="EuropeMap" type="Node2D" unique_id=2044096200]
+script = ExtResource("1_15su3")
+
+[node name="MapSprite" type="Sprite2D" parent="." unique_id=1674990769]
+texture = ExtResource("1_g14ix")
+
+[node name="MarkersContainer" type="Node2D" parent="." unique_id=764760263]
+
+[node name="MapCamera" type="Camera2D" parent="." unique_id=592920314]
+script = ExtResource("2_hml6h")
