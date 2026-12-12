@@ -34,6 +34,9 @@ func spawn_airport_markers() -> void:
 		child.queue_free()
 
 	for airport in GameState.airports:
+		if not airport.enabled:
+			continue
+
 		var pos: Vector2 = lat_lon_to_local_pos(airport.latitude, airport.longitude)
 
 		var marker := Node2D.new()

@@ -9,10 +9,13 @@ func _process(delta: float) -> void:
 	if time_to_update <= 0:
 		var new_passenger = _create_passenger()
 		time_to_update = rng.randf_range(3, 5)
-		# TODO Passenger zu GameState hinzufügen
+		
+		GameState.add_passenger(new_passenger)
 	
 func _create_passenger() -> Passenger:
-	var airports = GameState.airports
+	var airports = GameState.airports\
+		.filter(func(airport): return airport.enabled)
+		
 	var start_index = rng.randi_range(0, airports.size() - 1)
 	var start_airport = airports[start_index]
 	var dest_airports = airports\

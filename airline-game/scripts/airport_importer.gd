@@ -30,6 +30,10 @@ func load_airports() -> Array[Airport]:
 		entry.longitude = row[4].to_float()
 		entry.passengers_millions = row[5].to_int()
 		entry.country = row[6]
+		
+		var enabled_airports = [2, 10, 78] # AMS, MUC,IBZ aktiv
+		entry.enabled = line_index in enabled_airports
+		
 		airports.append(entry)
 	file.close()
 	return airports

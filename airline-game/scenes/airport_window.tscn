@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ddr0dgqxi4c35"]
+
+[node name="AirportWindow" type="Window" unique_id=915221260]
+oversampling_override = 1.0
+title = "MUC - Flughafen München"
+initial_position = 2
+size = Vector2i(400, 600)
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=1257681155]
+offset_right = 400.0
+offset_bottom = 600.0
+current_tab = 0
+
+[node name="Passengers" type="VBoxContainer" parent="TabContainer" unique_id=1440249089]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="Airplanes" type="VBoxContainer" parent="TabContainer" unique_id=404428565]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1

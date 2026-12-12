@@ -8,3 +8,6 @@ var latitude: float
 var longitude: float
 var passengers_millions: int
 var country: String
+
+var enabled: bool
+var passengers: Array[Passenger] = []
