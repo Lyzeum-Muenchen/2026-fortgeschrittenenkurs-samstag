@@ -8,6 +8,7 @@ extends Node2D
 # https://commons.wikimedia.org/wiki/File:Europe_location_map.svg
 @onready var map_sprite: Sprite2D = $MapSprite
 @onready var markers_container: Node2D = $MarkersContainer
+@onready var airport_window = $AirportWindow
 
 func _ready() -> void:
 	spawn_airport_markers()
@@ -45,5 +46,9 @@ func spawn_airport_markers() -> void:
 		var dot := AirportDot.new()
 		dot.airport = airport
 		marker.add_child(dot)
+		dot.airport_clicked.connect(handle_airport_clicked)
 
 		markers_container.add_child(marker)
+
+func handle_airport_clicked(airport: Airport):
+	airport_window.open_menu(airport)

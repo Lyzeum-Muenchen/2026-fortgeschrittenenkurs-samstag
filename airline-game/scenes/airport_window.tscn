@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://ddr0dgqxi4c35"]
 
+[ext_resource type="Script" uid="uid://co3xi5d575w3k" path="res://scenes/airport_window.gd" id="1_84ud0"]
+
 [node name="AirportWindow" type="Window" unique_id=915221260]
 oversampling_override = 1.0
 title = "MUC - Flughafen München"
 initial_position = 2
 size = Vector2i(400, 600)
+script = ExtResource("1_84ud0")
 
 [node name="TabContainer" type="TabContainer" parent="." unique_id=1257681155]
 offset_right = 400.0
