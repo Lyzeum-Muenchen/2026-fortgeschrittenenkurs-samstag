@@ -2,8 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://cimuj56hpqnn6" path="res://scenes/europe_map.tscn" id="1_80nbo"]
 [ext_resource type="Script" uid="uid://dqjh3em672wn7" path="res://game.gd" id="1_e2o6t"]
+[ext_resource type="Script" uid="uid://r7c88gw7pilg" path="res://scripts/passenger_generator.gd" id="3_feb5d"]
 
 [node name="Game" type="Node2D" unique_id=2134334540]
 script = ExtResource("1_e2o6t")
 
 [node name="EuropeMap" parent="." unique_id=2044096200 instance=ExtResource("1_80nbo")]
+
+[node name="Node" type="Node" parent="." unique_id=1868773814]
+script = ExtResource("3_feb5d")

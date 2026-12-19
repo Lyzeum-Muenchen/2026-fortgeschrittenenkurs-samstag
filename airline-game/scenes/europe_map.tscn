@@ -17,3 +17,4 @@ texture = ExtResource("1_g14ix")
 script = ExtResource("2_hml6h")
 
 [node name="AirportWindow" parent="." unique_id=915221260 instance=ExtResource("4_xpgnv")]
+visible = false
